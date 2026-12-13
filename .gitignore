@@ -1,0 +1,16 @@
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos de sistema / Configuraciones de editor
+.DS_Store
+.vscode/
+__pycache__/
+
+# Archivos temporales o pesados
+*.log
+*.tmp
